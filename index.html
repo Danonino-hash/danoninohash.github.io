@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code — How It Works</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Claude Code</h1>
+    <p class="tagline">Anthropic's AI coding agent for your terminal</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>What is Claude Code?</h2>
+      <p>
+        Claude Code is a command-line tool built by Anthropic that lets you work with
+        Claude — Anthropic's AI — directly in your terminal. It can read your files,
+        write and edit code, run commands, and help you build software from start to finish.
+      </p>
+    </section>
+
+    <section>
+      <h2>How does it work?</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="icon">📂</span>
+          <h3>Reads your codebase</h3>
+          <p>Claude Code can explore your project files, understand the structure, and find relevant code — just like a developer would.</p>
+        </div>
+        <div class="card">
+          <span class="icon">✏️</span>
+          <h3>Writes &amp; edits code</h3>
+          <p>It makes precise edits to existing files or creates new ones, following the style and conventions already in your project.</p>
+        </div>
+        <div class="card">
+          <span class="icon">🖥️</span>
+          <h3>Runs commands</h3>
+          <p>Claude Code can execute shell commands, run tests, install packages, and interact with git — all with your approval.</p>
+        </div>
+        <div class="card">
+          <span class="icon">🔌</span>
+          <h3>Connects to tools</h3>
+          <p>Via MCP (Model Context Protocol), it can connect to Slack, GitHub, databases, and other external services.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>A typical workflow</h2>
+      <ol class="steps">
+        <li><strong>Open your terminal</strong> in any project folder.</li>
+        <li><strong>Type <code>claude</code></strong> to start a session.</li>
+        <li><strong>Describe your task</strong> in plain English — "fix the login bug" or "add dark mode".</li>
+        <li><strong>Review the changes</strong> Claude proposes before they are applied.</li>
+        <li><strong>Iterate</strong> — ask follow-up questions or refine the result.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Key principles</h2>
+      <ul class="principles">
+        <li><strong>You stay in control.</strong> Claude asks for permission before running commands or making changes.</li>
+        <li><strong>Works on real codebases.</strong> No toy examples — it handles large, complex projects.</li>
+        <li><strong>Transparent.</strong> You can see every file it reads and every command it runs.</li>
+        <li><strong>Extensible.</strong> Hooks, custom slash commands, and MCP servers let you tailor the workflow.</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <h2>Learn more</h2>
+      <a href="https://docs.anthropic.com/en/docs/claude-code/overview" target="_blank" rel="noopener">Official Claude Code docs →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made by danonino-hash · Content based on Anthropic's Claude Code</p>
+  </footer>
+</body>
+</html>
